@@ -1036,6 +1036,17 @@
   color: var(--text-muted, #666);
 }
 
+.post-image {
+  margin: 0 0 2.5rem 0;
+}
+
+.post-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
 /* Tipografija samog teksta unutar posta */
 .post-content {
   font-size: 1.125rem; /* 18px za ugodno čitanje */

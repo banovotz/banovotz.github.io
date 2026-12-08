@@ -3,4 +3,5 @@ _site/
 .jekyll-metadata
 .bundle/
 Vendor/
+AGENTS.md
 node_modules

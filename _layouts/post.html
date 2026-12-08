@@ -40,7 +40,8 @@ layout: default
   <header class="post-header text-center">
 
     {% if page.category %}
-    <span class="note-category">{{ post.category | replace: "-", " " }}</span>
+    {% assign post_category = site.data.categories | where: "slug", page.category | first %}
+    <span class="note-category">{{ post_category.name | default: page.category | replace: "-", " " }}</span>
     {% endif %}
     <h1  class="post-title" itemprop="headline">{{ page.title }}</h1>
     
@@ -57,6 +58,11 @@ layout: default
     </div>
   </header>
 
+  {% if page.image and page.image != "" %}
+  <figure class="post-image">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" itemprop="image">
+  </figure>
+  {% endif %}
 
   <!-- Sadržaj Posta -->
   <div class="post-content" itemprop="articleBody">
