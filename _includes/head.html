@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | default: site.title | xml_escape }}">
 <meta name="twitter:description" content="{{ page.description | default: site.description | xml_escape }}">
-<meta name="twitter:image" content="{{ page.image | default: site.image | absolute_url }}">
+<meta name="twitter:image" content="{{ page.image | default: site.image | relative_url }}">
 
 <!-- Clean, absolute path injection using Jekyll filters -->
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
