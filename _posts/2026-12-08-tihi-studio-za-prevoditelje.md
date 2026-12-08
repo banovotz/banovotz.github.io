@@ -7,7 +7,7 @@ image: 'assets/images/darius-bashar-NcNkCpMlYDk-unsplash.jpg'
 description: 'pagenorma je Tihi studio za prevoditelje - softverski alat koji književnim prevoditeljima olakšava upravljanje temom prijevoda i financijama uz moćne alate poput tezarija, glosara i QA komentara.'
 ---
 
-Dugo nisam napisao blog post, zbog posla naravno, ali ne prevoditeljskog. Naime, dok sam prevodio zadnjih par naslova (čim izađu, javim ovdje), prisjetio sam se nekih prevoditeljskih teškoća koje ovaj posao čine kompliciranijim nego što bi mogao biti. Navodim ih ovdje po redosljedu kako se pojavljuju. Nestrpljivima kojima se ne da čitati cijeli tekst,  odmah kažem da sam sve probleme uspješno riješio 😀🚀, a rješenje možete vidjeti na [pagenorma.eu](https://pagenorma.eu)
+Dugo nisam napisao blog post, zbog posla naravno, ali ne prevoditeljskog. Naime, dok sam prevodio zadnjih par naslova (čim izađu, javim ovdje), prisjetio sam se nekih prevoditeljskih teškoća koje ovaj posao čine kompliciranijim nego što bi mogao biti. Navodim ih ovdje po redosljedu kako se pojavljuju. Nestrpljivima kojima se ne da čitati cijeli tekst,  odmah kažem da sam sve probleme uspješno riješio dok me nije bilo 😀🚀, a rješenje možete vidjeti na [pagenorma.eu](https://pagenorma.eu)
 
 Za one kojma se da čitati evo priče.
 
