@@ -27,7 +27,7 @@ Književni prijevod tu granicu između *langue* i *lalangue* stalno prelazi u ob
 
 Uzmimo jednostavan primjer. Engleska riječ *sound* može značiti zvuk, zdravlje, tjesnac i glagol “zvučati”. U hrvatskom te niti nose različite riječi: *zvuk*, *zdrav*, *tjesnac*, *zvučati*. Prevoditelj koji u izvorniku naiđe na rečenicu u kojoj se te vrijednosti prelamaju mora odlučiti koja će nit ostati vidljiva, a koja će se izgubiti. Nema rješenja koje čuva sve. Ima samo odluka koja čuva ono najvažnije — i svijest da je nešto neizbježno ostalo izvan prijevoda.
 
-Upravo je to mjesto na kojem *lalangue* postaje prevodilački problem, a ne samo filozofski ukras. Ona nije “atmosfera” koju možemo dodati na kraju, kao začin. Ona je struktura izvornika. Ako je izgubimo, prijevod može biti točan i istovremeno mrtav. Ako je pretjerano lovimo, prijevod može postati muzej zvučnih efekata u kojem se izgubio smisao. Književno prevođenje je umijeće hodanja po tom uskom rubu.
+Upravo je to mjesto na kojem *lalangue* postaje prevodilački problem, a ne samo filozofski ukras jer je sama struktura izvornika. Ako je izgubimo, prijevod može biti točan i istovremeno mrtav. Ako je pretjerano lovimo, prijevod može postati muzej zvučnih efekata u kojem se izgubio smisao. Književno prevođenje je umijeće hodanja po tom uskom rubu.
 
 Lacan bi rekao da prevoditelj ima posla s onim što se u govoru uvijek izmiče: s *dire*, činom govorenja, a ne samo s *dit*, izrečenim sadržajem. Prevesti *dit* znači prenijeti informaciju. Prevesti *dire* znači sačuvati gestu kojom se informacija izgovara — onu vrstu tišine, ironije, oklijevanja ili tjelesnog naboja koja rečenicu čini baš tom, a ne nekom drugom rečenicom.
 
@@ -39,7 +39,7 @@ To je važno razumjeti bez mistifikacije. *Neuralese* nije tajni jezik koji mode
 
 Zato je *neuralese* zrcalna slika *lalanguea*, ali u zrcalu koje ne vraća tijelo. *Lalangue* je jezik prije smisla, ali ispunjen uživanjem, sjećanjem i singularnošću govornika. *Neuralese* je jezik prije smisla, ali ispražnjen od subjekta. U njemu nema govornika koji se u riječi gubi ili pronalazi; postoji samo sustav koji optimizira vjerojatnost sljedećeg znaka.
 
-To ne znači da je *neuralese* “hladniji” ili “manje stvaran” od *lalanguea*. Znači nešto drugo: on pripada drugom redu iskustva. *Lalangue* je unutrašnjost govora, njegova tjelesna podloga. *Neuralese* je vanjština govora, njegova statistička sjena. Prvi se otvara prema nesvjesnom, drugi prema izračunu. Oba izmiču prevoditelju, ali svaki na svoj način.
+*Lalangue* je unutrašnjost govora, njegova tjelesna podloga. *Neuralese* je vanjština govora, njegova statistička sjena. Prvi se otvara prema nesvjesnom, drugi prema izračunu. Oba izmiču prevoditelju, ali svaki na svoj način.
 
 ## Dva ponora i jedna prevoditeljska etika
 
