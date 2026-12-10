@@ -59,4 +59,4 @@ Književni prijevod živi u tom prvom pokretu. On polazi od odjeka, a ne od info
 
 Umjetna inteligencija može nam u tome pomoći. Može predložiti brzu verziju, osloboditi vrijeme za istraživanje, upozoriti na nedosljednost. Ali ne može preuzeti odgovornost za onaj trenutak u kojem se odlučuje da će prijevod zvučati ovako, a ne onako. Ta odluka uvijek je ljudska, jer uvijek pretpostavlja tijelo koje sluša, pamćenje koje povezuje i čitatelja kojemu se govori.
 
-Jezik prije jezika nije jedan. Postoje barem dva: onaj koji govori iz nas i onaj koji govori mimo nas. Prvi je *lalangue*, drugi *neuralese*. Prevoditelj je, ako išta, onaj koji zna razliku — i koji se trudi da se ta razlika ne izbriše u glatkoći gotove rečenice.
+Lalanguage tako mpžda više nije jedini jezik prije jezika.  Ali ostaje i dalje onaj koji govori iz nas. Postoji izgleda i onaj koji govori mimo nas - mimo naše tjelesnosti, i ostaje u samim strukturama statiskike. Prevoditelj je, ako išta, onaj koji zna razliku — i koji se trudi da se ta razlika ne izbriše u glatkoći gotove rečenice.
